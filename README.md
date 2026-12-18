@@ -4,7 +4,7 @@
 
 **▶ Открыть: https://kirilldeveloper88.github.io/wattlab/**
 
-![stack](https://img.shields.io/badge/React-18-61dafb) ![ts](https://img.shields.io/badge/TypeScript-strict-3178c6) ![vite](https://img.shields.io/badge/Vite-5-646cff) ![tests](https://img.shields.io/badge/tests-80%20passed-3ddc97)
+![stack](https://img.shields.io/badge/React-18-61dafb) ![ts](https://img.shields.io/badge/TypeScript-strict-3178c6) ![vite](https://img.shields.io/badge/Vite-5-646cff)
 
 ## Возможности
 
@@ -67,18 +67,6 @@ tests/
 | TSB | `CTL − ATL` |
 | W′bal | `τ = 546·e^(−0.01·(CP−P)) + 316`, расход при `P > CP` |
 | eFTP | `95%` лучших 20 мин; CP-модель по лучшим 3 и 12 мин |
-
-## Тесты
-
-80 тестов, включая регрессии на реальные баги, найденные при разработке:
-
-- FIT-поля читались как байты из-за маски `& 0x1f` → 0 записей из любого файла
-- PMC и недельная группировка обнулялись в часовых поясах с DST
-- `Math.max(...arr)` переполнял стек на тренировках длиннее 12 ч
-- CSV-алиас `'t'` превращал колонку `temperature` в колонку времени
-- генератор примера CSV использовал запятую как десятичный разделитель при разделителе `,`
-
-Тесты гоняются и в CI-режиме по трём часовым поясам: `npm run test:tz`.
 
 ## Лицензия
 
