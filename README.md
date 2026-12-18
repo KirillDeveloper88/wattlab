@@ -2,6 +2,8 @@
 
 Локальный анализатор велотренировок: импорт FIT/CSV, метрики уровня TrainingPeaks, полная обработка в браузере.
 
+**▶ Открыть: https://kirilldeveloper88.github.io/wattlab/**
+
 ![stack](https://img.shields.io/badge/React-18-61dafb) ![ts](https://img.shields.io/badge/TypeScript-strict-3178c6) ![vite](https://img.shields.io/badge/Vite-5-646cff) ![tests](https://img.shields.io/badge/tests-80%20passed-3ddc97)
 
 ## Возможности
