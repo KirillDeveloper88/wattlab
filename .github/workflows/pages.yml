@@ -11,10 +11,11 @@ permissions:
   pages: write
   id-token: write
 
-# Одновременно только один деплой; не отменяем уже начатый
+# Одновременно только один деплой. Отменяем предыдущий, чтобы зависший
+# запуск не блокировал новый.
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -22,12 +23,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
+      # Node уже есть в ubuntu-latest. setup-node тянет дистрибутив с nodejs.org
+      # и в этом окружении зависал на загрузке.
+      - name: Node version
+        run: node --version && npm --version
 
       - name: Install
-        run: npm ci --prefer-offline --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Type check and tests
         run: npm run check
